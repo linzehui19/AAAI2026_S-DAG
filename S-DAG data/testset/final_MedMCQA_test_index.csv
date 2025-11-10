@@ -1,0 +1,929 @@
+question,answer,answer index,skills,node list,edge list,edge index,main expert,subject expert,supporting expert
+"Non-union is common in fracture of
+Options: 
+0. Scapula
+1. Talus
+2. Neck of femur
+3. Tibial fracture
+",Neck of femur,2,"{'Medicine': 0.656, 'Biology': 0.1976, 'Engineering': 0.1464}","[0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (4, 13)]","tensor([[ 9,  4],
+        [13, 13]])",13,"[9, 4]",[]
+"Area falling under 2 S.D. curve would be around -
+Options: 
+0. 66%
+1. 95%
+2. 57%
+3. 99%
+",95%,1,"{'Math': 0.8022, 'Physics': 0.1978}","[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]","[(1, 0)]","tensor([[1],
+        [0]])",0,[1],[]
+"A ninfectiousdisease shows iceberg phenomenon. That means it has -
+Options: 
+0. More case fatality rate
+1. More SAR
+2. More subclinical cases
+3. More complications
+",More subclinical cases,2,"{'Biology': 0.261, 'Medicine': 0.5808, 'Health': 0.1583}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"All of the following are true about prevention of vitamin A deficiency by supplements except:
+Options: 
+0. Dose in children over 1 year is 2 lac IU orally
+1. Dose in infants less than 6 month (not being breast fed is 50 thousand IV orally)
+2. Dose in first trimester of pregnancy is 1 lac IU
+3. Under CSSM Programme first dose (1 lac IU) is given at 9 months of age along with measles
+",Dose in first trimester of pregnancy is 1 lac IU,2,"{'Health': 0.2543, 'Biology': 0.3105, 'Medicine': 0.281, 'Chemistry': 0.1542}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(2, 6), (6, 9), (13, 9), (2, 9), (6, 13), (2, 13)]","tensor([[ 2,  6, 13,  2,  6,  2],
+        [ 6,  9,  9,  9, 13, 13]])",9,[2],"[13, 6]"
+"The following features differentiate Rotor syndrome from Dubin Johnson's syndrome EXCEPT
+Options: 
+0. Liver in patients with Rotor syndrome has no increased pigmentation and appears normal
+1. In Rotor syndrome, Gall bladder is usually visualized on cholecystography
+2. Total urinary coproporphyin is substantially increased in Rotor syndrome
+3. Fraction of coproporphyin I in urine is elevated usually more than 80% of the total in Rotor syndrome
+",Fraction of coproporphyin I in urine is elevated usually more than 80% of the total in Rotor syndrome,3,"{'Biology': 0.3674, 'Medicine': 0.3008, 'Chemistry': 0.1824, 'Health': 0.1494}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (2, 9), (6, 9), (2, 13), (6, 13)]","tensor([[13,  2,  6,  2,  6],
+        [ 9,  9,  9, 13, 13]])",9,"[2, 6]",[13]
+"Arrange the incidence of various types of breast cancers in increasing incidence. a. PTEN ( Cowden disease )b. Sporadic breast cancerc. Hereditary breast cancerd. BRCA1e. BRCA2f. Familial breast cancer
+Options: 
+0. a,b,c,d,e,f
+1. a,d,b,c,f,e
+2. c,a,f,d,b,e
+3. a,c,f,e,d,b
+","a,c,f,e,d,b",3,"{'Biology': 0.3939, 'Medicine': 0.2918, 'Health': 0.1956, 'Psychology': 0.1186}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (7, 9), (6, 13), (7, 13)]","tensor([[13,  6,  7,  6,  7],
+        [ 9,  9,  9, 13, 13]])",9,"[6, 7]",[13]
+"Reticulocytosis is seen in all except :
+Options: 
+0. P.N.H.
+1. Hemolysis
+2. Nutritional anemia
+3. Dyserythropoietic syndrome
+",Nutritional anemia,2,"{'Biology': 0.5156, 'Medicine': 0.3127, 'Health': 0.1716}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9)]","tensor([[13,  6],
+        [ 9,  9]])",9,"[13, 6]",[]
+"Acid mucin is best demonstrated by the stain ?
+Options: 
+0. Alcian blue
+1. Periodic Acid Schiff (P.A.S.)
+2. Van Gieson
+3. Reticulin
+",Alcian blue,0,"{'Biology': 0.7202, 'Medicine': 0.1607, 'Chemistry': 0.1191}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (2, 9)]","tensor([[13,  2],
+        [ 9,  9]])",9,"[13, 2]",[]
+"A child presenting with clinical features of an endocrine abnormality showed epiphyseal dysgenesis in imaging studies. Epiphyseal dysgenesis is a pathognomonic feature of:
+Options: 
+0. Hypoparathyroidism
+1. Hyperparathyroidism
+2. Hypothyroidism
+3. Hypehyroidism
+",Hypothyroidism,2,"{'Medicine': 0.5363, 'Biology': 0.2663, 'Health': 0.1973}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Troponin-T is preferable to CPK-MB in the diagnosis of acute myocardial infarction (MI) in all of the following situations, EXCEPT:
+Options: 
+0. Bedside diagnosis of MI
+1. Postoperatively (after CABG)
+2. Reinfarction after 4 days
+3. Small infarcts
+",Reinfarction after 4 days,2,"{'Medicine': 0.4368, 'Biology': 0.3236, 'Health': 0.2397}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"A female developed consumptive coagulopathy after an obstetric event. Consumptive coagulopathy is MOST commonly found in:
+Options: 
+0. Abruptio placentae
+1. IUCD
+2. Dead fetus
+3. Retained products of conception
+",Abruptio placentae,0,"{'Medicine': 0.5363, 'Biology': 0.2663, 'Health': 0.1973}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Aids infect:
+Options: 
+0. B cells
+1. Helper T cells
+2. Killer T cells
+3. Regular T cells
+",Helper T cells,1,"{'Biology': 0.4987, 'Medicine': 0.2241, 'Health': 0.166, 'Psychology': 0.1113}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (7, 9)]","tensor([[13,  6,  7],
+        [ 9,  9,  9]])",9,"[13, 6, 7]",[]
+"All are true about liver adenoma except
+Options: 
+0. Normal liver architecture
+1. Increased fat
+2. Increased glycogen
+3. Cells arranged in cords
+",Normal liver architecture,0,"{'Medicine': 0.656, 'Biology': 0.1976, 'Health': 0.1464}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"A 35 year old female P3 + 0 is observed to have CIN grade III on colposcopic biopsy. Which of the following would be the best initial management?
+Options: 
+0. Cryosurgery
+1. Conization
+2. LEEP
+3. Hysterectomy
+",LEEP,2,"{'Medicine': 0.5611, 'Biology': 0.2521, 'Health': 0.1868}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"HMP shunt is of great importance in cellular metabolism because it produces
+Options: 
+0. ATP
+1. ADP
+2. Acetyl CoA
+3. NADPH
+",NADPH,3,"{'Biology': 0.7202, 'Chemistry': 0.1607, 'Medicine': 0.1191}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(2, 9), (13, 9)]","tensor([[ 2, 13],
+        [ 9,  9]])",9,"[2, 13]",[]
+"Triad of Wernicke's encehalopathy is all except
+Options: 
+0. Global confusion
+1. ophtalmoplegia
+2. ataxia
+3. hemiparesis
+",hemiparesis,3,"{'Medicine': 0.6631, 'Biology': 0.148}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"Which of the following is beneficial for patient suffering from gyrate atrophy of choroid due to deficiency of enzyme Ornithine trans carbomylase
+Options: 
+0. Ornithine free diet
+1. Arginine free diet
+2. Folic acid & pyridoxine
+3. Angiod Streaks
+",Arginine free diet,1,"{'Medicine': 0.3378, 'Biology': 0.3056, 'Chemistry': 0.2049, 'Health': 0.1518}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13), (6, 13), (2, 9), (6, 9)]","tensor([[ 9,  2,  6,  2,  6],
+        [13, 13, 13,  9,  9]])",13,"[2, 6]",[9]
+"Large nasal cavity with thick crust formation internally and 'woody' feel of external nose is TRUE about?
+Options: 
+0. Rhinoscleroma
+1. Rhinosporidiosis
+2. Atrophic rhinitis
+3. Vasomotor rhinitis
+",Rhinoscleroma,0,"{'Medicine': 0.7478, 'Biology': 0.151, 'Health': 0.1012}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Physiological uncoupler is-
+Options: 
+0. Thermogonin
+1. 2, 4 nitrophenol
+2. 2, 4Dinitrophenol
+3. Oligomycin
+",Thermogonin,0,"{'Biology': 0.7222, 'Chemistry': 0.1458, 'Medicine': 0.1319}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(2, 9), (13, 9)]","tensor([[ 2, 13],
+        [ 9,  9]])",9,"[2, 13]",[]
+"Regarding unicornuate uterus true is
+Options: 
+0. Defect in fusion of mullerian ducts
+1. Single uterus with 2 fallopian tubes
+2. One duct is completely absent
+3. Best reproductive outcome
+",One duct is completely absent,2,"{'Medicine': 0.8022, 'Biology': 0.1978}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"Which drug is not effective against H pylori?
+Options: 
+0. Colloidal bismuth
+1. Metronidazole
+2. Amoxycilline
+3. Erythromycin
+",Erythromycin,3,"{'Medicine': 0.4295, 'Biology': 0.2605, 'Chemistry': 0.193, 'Health': 0.117}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13), (6, 13), (2, 9), (6, 9)]","tensor([[ 9,  2,  6,  2,  6],
+        [13, 13, 13,  9,  9]])",13,"[2, 6]",[9]
+"Glucose in renal tubules reabsorbed and is transpoed through the following mechanism:
+Options: 
+0. Na antepo
+1. Na cotranspo
+2. K antepo
+3. K sympo
+",Na cotranspo,1,"{'Biology': 0.7202, 'Medicine': 0.1607, 'Chemistry': 0.1191}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (2, 9)]","tensor([[13,  2],
+        [ 9,  9]])",9,"[13, 2]",[]
+"Epithelial xerosis of the conjunctiva is caused by -
+Options: 
+0. Trachoma
+1. Diphtheria
+2. Xerophthalmia
+3. Pemphigus
+",Xerophthalmia,2,"{'Medicine': 0.6331, 'Biology': 0.2107, 'Health': 0.1561}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Constipation is caused by all of the following drugs EXCEPT:
+Options: 
+0. Neostigmine
+1. Atropine
+2. Morphine
+3. Fentanyl
+",Neostigmine,0,"{'Medicine': 0.4615, 'Biology': 0.3093, 'Health': 0.2292}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Absolutely contra indicated anti-hypertensive drug in pregnancy is
+Options: 
+0. Enalapril
+1. Diazoxide
+2. Atenolol
+3. Nifedipine
+",Enalapril,0,"{'Medicine': 0.7506, 'Biology': 0.1371, 'Health': 0.1123}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Hyperfractionation radiotherapy is used in the management of –
+Options: 
+0. Lung cancer
+1. Breast cancer
+2. Seminoma
+3. Ovarian cancer
+",Lung cancer,0,"{'Medicine': 0.656, 'Biology': 0.1976, 'Health': 0.1464}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Chorionic villous sampling done before 10 weeks may results in :
+Options: 
+0. Fetal less
+1. Fetomaternal hemorrhage
+2. Oromandibular limb defects
+3. Sufficient material not obtained
+",Oromandibular limb defects,2,"{'Medicine': 0.5856, 'Biology': 0.2381, 'Health': 0.1764}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Mousy (musty) odour of urine is feature of
+Options: 
+0. Phenylketonuria
+1. Maple syrup urine disease
+2. Glutaric acidemia
+3. Howkinsinuria
+",Phenylketonuria,0,"{'Medicine': 0.4295, 'Biology': 0.2605, 'Health': 0.193, 'Chemistry': 0.117}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (2, 13), (6, 9), (2, 9)]","tensor([[ 9,  6,  2,  6,  2],
+        [13, 13, 13,  9,  9]])",13,"[6, 2]",[9]
+"Highest LAP score is seen in:
+Options: 
+0. CML
+1. Polychthemia vera
+2. PNH
+3. Pregnancy
+",Polychthemia vera,1,"{'Math': 0.1717, 'Physics': 0.1041, 'Medicine': 0.63}","[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]","[(0, 13), (1, 13)]","tensor([[ 0,  1],
+        [13, 13]])",13,"[0, 1]",[]
+"Organism which can penetrate normal cornea: March 2013 (c)
+Options: 
+0. Mycobacterium tuberculosis
+1. Neisseria gonorrhoeae
+2. Neisseria meningitidis
+3. Mycobacterium leprae
+",Neisseria gonorrhoeae,1,"{'Biology': 0.7311, 'Medicine': 0.2689}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9)]","tensor([[13],
+        [ 9]])",9,[13],[]
+"Which of the following anticancer drug is excreted by lungs?
+Options: 
+0. 5-Fluorouracil
+1. Cyclophosphamide
+2. Doxorubicin
+3. Cisplatin
+",5-Fluorouracil,0,"{'Medicine': 0.3709, 'Biology': 0.2748, 'Chemistry': 0.2036, 'Health': 0.1508}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13), (6, 13), (2, 9), (6, 9)]","tensor([[ 9,  2,  6,  2,  6],
+        [13, 13, 13,  9,  9]])",13,"[2, 6]",[9]
+"A lady came with unilateral white skin lesions with leukotrichia. Shows 2 white spots 1 x 1cm each over left side of chin and neck. Diagnosis?
+Options: 
+0. Segmental vitiligo
+1. Piebaldism
+2. Waardenburg's syndrome
+3. Regional vitiligo
+",Segmental vitiligo,0,"{'Medicine': 0.6912, 'Biology': 0.1395}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"A patient with discharge per vagina was evaluated and on endocervical biopsy Chlamydia was found. Treatment to be given in this case is :
+Options: 
+0. Azithromycin and contact tracing
+1. Mtronidazole only
+2. Doxycycline and metronidazole
+3. Azithromycin
+",Azithromycin and contact tracing,0,"{'Medicine': 0.7731, 'Biology': 0.1412}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"Acetylcholine is secreted in eyes by
+Options: 
+0. Bipolar cells
+1. Ganglion cells
+2. Horizontal cells
+3. Amacrine cells
+",Amacrine cells,3,"{'Biology': 0.7202, 'Medicine': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9)]","tensor([[13,  6],
+        [ 9,  9]])",9,"[13, 6]",[]
+"1 ml of 7.5% sodium bicarbonate provides:-
+Options: 
+0. 0.5 meq bicarbonate
+1. 0.9 meq bicarbonate
+2. 1.1 meq bicarbonate
+3. 1.5 meq bicarbonate
+",0.9 meq bicarbonate,1,"{'Medicine': 0.403, 'Chemistry': 0.2985, 'Math': 0.2985}","[1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]","[(2, 13), (0, 13)]","tensor([[ 2,  0],
+        [13, 13]])",13,"[2, 0]",[]
+"The primary goal of glucocorticoid treatment in rheumatoid arthritis is:
+Options: 
+0. Suppression of inflammation and improvement in functional capacity
+1. Reversal of the degenerative process
+2. Development of a sense of well-being in the patient
+3. Prevention of suppression of the hypothalamic pituitary adrenal axis
+",Suppression of inflammation and improvement in functional capacity,0,"{'Medicine': 0.4368, 'Biology': 0.3236, 'Health': 0.2397}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"The following organisms are known to develop resistance to Penicillin except :
+Options: 
+0. Staphylococcus
+1. Streptococcus
+2. Pneumococcus
+3. Treponema
+",Treponema,3,"{'Biology': 0.5675, 'Medicine': 0.1889, 'Chemistry': 0.1399, 'Health': 0.1037}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (2, 9), (6, 9)]","tensor([[13,  2,  6],
+        [ 9,  9,  9]])",9,"[13, 2, 6]",[]
+"Contrast media of choice for myelogram is
+Options: 
+0. Urografin 75%
+1. Conray 470
+2. lohexol
+3. Biligrafin
+",lohexol,2,"{'Medicine': 0.7202, 'Biology': 0.1607, 'Chemistry': 0.1191}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13)]","tensor([[ 9,  2],
+        [13, 13]])",13,"[9, 2]",[]
+"A 12-year-old child with Renal tubular acidosis type 1 is having muscle cramps and weakness. ECG shows all except?
+Options: 
+0. T wave inversion with U waves
+1. ST depression
+2. Heart rate of 75 beats per minute
+3. Absent P waves
+",Absent P waves,3,"{'Medicine': 0.4, 'Biology': 0.2682, 'Health': 0.1987, 'Chemistry': 0.1332}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (2, 13), (6, 9), (2, 9)]","tensor([[ 9,  6,  2,  6,  2],
+        [13, 13, 13,  9,  9]])",13,"[6, 2]",[9]
+"True about competitive inhibition with first order kinetics
+Options: 
+0. Km increased, Vmax same
+1. Vmax increased, Km same
+2. Km same, Vmax decrease
+3. Km same, Vmax increase
+","Km increased, Vmax same",0,"{'Biology': 0.4, 'Chemistry': 0.2682, 'Math': 0.1987, 'Medicine': 0.1332}","[1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(2, 9), (0, 9), (13, 9), (0, 2), (13, 2)]","tensor([[ 2,  0, 13,  0, 13],
+        [ 9,  9,  9,  2,  2]])",9,"[0, 13]",[2]
+"The hyaline membrane in the lung is seen in -
+Options: 
+0. Respiratory distress syndrome
+1. Pulmonary edema
+2. Pneumococcal Pneumonia
+3. Acute viral hepatitis
+",Respiratory distress syndrome,0,"{'Biology': 0.4992, 'Medicine': 0.3346, 'Health': 0.1662}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (6, 13)]","tensor([[13,  6,  6],
+        [ 9,  9, 13]])",9,[6],[13]
+"Anterior Staphyloma is seen in:
+Options: 
+0. Sloughing corneal ulcer
+1. Scleritis
+2. Glaucoma
+3. Patholog ical myopia
+",Sloughing corneal ulcer,0,"{'Medicine': 0.7478, 'Biology': 0.151, 'Health': 0.1012}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Which vitamin deficiency may lead to Keratinization
+Options: 
+0. A
+1. B
+2. C
+3. D
+",A,0,"{'Biology': 0.4987, 'Medicine': 0.2241, 'Health': 0.166, 'Chemistry': 0.1113}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (2, 9)]","tensor([[13,  6,  2],
+        [ 9,  9,  9]])",9,"[13, 6, 2]",[]
+"Which of the following is the main stimulator of production of eosinophils?
+Options: 
+0. IL-1
+1. IL-5
+2. IL-4
+3. IL-6
+",IL-5,1,"{'Biology': 0.7202, 'Medicine': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9)]","tensor([[13,  6],
+        [ 9,  9]])",9,"[13, 6]",[]
+"Eye of the tiger sign is previously known to have one to one correlation with which of the following conditions?
+Options: 
+0. Pantothenate kinase associated neurodegeneration (PKAN)
+1. Neurofibromatosis type-1
+2. Glomus tumor
+3. Alobar holorosencephaly
+",Pantothenate kinase associated neurodegeneration (PKAN),0,"{'Medicine': 0.656, 'Biology': 0.1976, 'Health': 0.1464}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Most common site of rhabdomyosarcoma is?
+Options: 
+0. Orbit
+1. Nasopharynx
+2. Extremities
+3. Hypopharynx
+",Orbit,0,"{'Medicine': 0.656, 'Biology': 0.1976, 'Health': 0.1464}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Which of the following is true about parathyroid?
+Options: 
+0. Upper parathyroid glands are superior to junction of inferior thyroid aery and RLN
+1. Most common location of ectopic parathyroid glands is paraesophageal
+2. Lower parathyroid is anterior to RLN
+3. All of the above
+",All of the above,3,"{'Biology': 0.7685, 'Medicine': 0.2315}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9)]","tensor([[13],
+        [ 9]])",9,[13],[]
+"For gold inlays gingival margin finish line should be
+Options: 
+0. Shoulder preparation
+1. Chamfer preparation
+2. Bevel
+3. Knife edge
+",Bevel,2,"{'Medicine': 0.4086, 'Engineering': 0.1836, 'Biology': 0.2242, 'Health': 0.1836}","[0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(4, 13), (9, 13), (6, 13)]","tensor([[ 4,  9,  6],
+        [13, 13, 13]])",13,"[4, 9, 6]",[]
+"A 25-yr man C/O recurrent episodes of flexural eczema, contact urticaria, recurrent skin infections & severe abdominal cramps & diarrhea upon taking sea foods. He is suffering from:
+Options: 
+0. Seborrheic dermatitis
+1. Atopic dermatitis
+2. Airborne contact dermatitis
+3. Nummular dermatitis
+",Atopic dermatitis,1,"{'Medicine': 0.6334, 'Biology': 0.1562, 'Health': 0.1157}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Which of the following fracture needs a violent force?
+Options: 
+0. Fracture Neck of femur
+1. Interochanteric fracture
+2. Clavicle fracture
+3. Colles fracture
+",Interochanteric fracture,1,"{'Physics': 0.5856, 'Medicine': 0.2381, 'Biology': 0.1764}","[0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 1), (9, 1)]","tensor([[13,  9],
+        [ 1,  1]])",1,"[13, 9]",[]
+"The signs and symptoms of CRF are seen from what stage of renal deterioration -
+Options: 
+0. GFR-90ml/min/1.73m2
+1. GFR-70ml/min/1.73m2
+2. GFR-45ml/min/1.73m2
+3. GFR-80ml/min/1.73m2
+",GFR-45ml/min/1.73m2,2,"{'Medicine': 0.5675, 'Biology': 0.1889, 'Health': 0.1399, 'Psychology': 0.1037}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (7, 13)]","tensor([[ 9,  6,  7],
+        [13, 13, 13]])",13,"[9, 6, 7]",[]
+"All are true regarding bleaching powder, except –
+Options: 
+0. Contains about 33% of available chlorine
+1. It is a stable compound
+2. White amorphous compound
+3. Strong bleaching agent
+",It is a stable compound,1,"{'Chemistry': 0.6655, 'Health': 0.11, 'Medicine': 0.1344}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0]","[(6, 2), (13, 2)]","tensor([[ 6, 13],
+        [ 2,  2]])",2,"[6, 13]",[]
+"Higher pulse frequency of GnRH
+Options: 
+0. Stimulates FSH Preferentially
+1. Stimulates LH Preferentially
+2. Decreases both FSH and LH
+3. Decreases LH preferentially
+",Stimulates LH Preferentially,1,"{'Biology': 0.6872, 'Medicine': 0.1873, 'Health': 0.1255}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9)]","tensor([[13,  6],
+        [ 9,  9]])",9,"[13, 6]",[]
+"All are true about full thickness rectal prolapse except:
+Options: 
+0. Elderly are at risk
+1. Common in children
+2. More common in female
+3. sensation of incomplete evacuation
+",Common in children,1,"{'Medicine': 0.7202, 'Biology': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"A 70 yr old man presents with 10 prosopagnosia loss of memory, 3rd person hallucination since 1 month. On examination deep Tendon reflexes are increased, minimental examination score is 20/30. What is most likely diagnosis:
+Options: 
+0. Dissociated Dementia
+1. Schizphrenia
+2. Alzheimers disease
+3. Psychotic disorder
+",Alzheimers disease,2,"{'Medicine': 0.4623, 'Psychology': 0.2537, 'Biology': 0.1701, 'Health': 0.114}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(7, 13), (9, 13), (6, 13), (9, 7), (6, 7)]","tensor([[ 7,  9,  6,  9,  6],
+        [13, 13, 13,  7,  7]])",13,"[9, 6]",[7]
+"Which of the following Anti-retro viral agent can cause bone marrow suppression?
+Options: 
+0. Ritonavir
+1. Zidovudine
+2. Stavudine
+3. Didanosine
+",Zidovudine,1,"{'Medicine': 0.4987, 'Biology': 0.2241, 'Health': 0.166, 'Chemistry': 0.1113}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (2, 13)]","tensor([[ 9,  6,  2],
+        [13, 13, 13]])",13,"[9, 6, 2]",[]
+"PQLI includes -
+Options: 
+0. IMR
+1. Life expectancy at birth
+2. MMR
+3. Per capita income
+",IMR,0,"{'Economics': 0.6457, 'Health': 0.3543}","[0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]","[(6, 5)]","tensor([[6],
+        [5]])",5,[6],[]
+"Which of the following drugs is associated with gingival hyperplasia?
+Options: 
+0. Dihydropyridines
+1. Tetracyclines
+2. Cyclosporin
+3. Metronidazole
+",Cyclosporin,2,"{'Medicine': 0.5363, 'Biology': 0.2663, 'Health': 0.1973}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Incomplete casting can be due to:
+Options: 
+0. Insufficient venting.
+1. Inadequate or too small spreu.
+2. Low casting pressure.
+3. All of the above.
+",All of the above.,3,"{'Engineering': 0.5114, 'Physics': 0.2807, 'Chemistry': 0.2079}","[0, 1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]","[(1, 4), (2, 4)]","tensor([[1, 2],
+        [4, 4]])",4,"[1, 2]",[]
+"Aspergers syndrome is a –
+Options: 
+0. Developmental delay
+1. Neuromuscular disease
+2. Degenerative disorder
+3. Metabolic disorder
+",Developmental delay,0,"{'Psychology': 0.6449, 'Medicine': 0.2373, 'Biology': 0.1178}","[0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0]","[(13, 7), (9, 7)]","tensor([[13,  9],
+        [ 7,  7]])",7,"[13, 9]",[]
+"Inferior alveolar nerve block alone can be used in:
+Options: 
+0. Pulpotomy of 3rd molar
+1. Apicoectomy of 3rd molar
+2. Extraction of 1st molar
+3. Root resection of 1st molar
+",Pulpotomy of 3rd molar,0,"{'Medicine': 0.5139, 'Biology': 0.2552, 'Health': 0.2309}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Shy Dragor Syndrome is
+Options: 
+0. Vasovagal syncope
+1. Orthostatic hypotension
+2. Intestinal polyp
+3. Acute adrenergic shock
+",Orthostatic hypotension,1,"{'Medicine': 0.8025, 'Biology': 0.1086}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"What is most commonly involved in carcinoma colon -
+Options: 
+0. Caecum
+1. Rectosigtmoid colon
+2. Transverse colon
+3. Ascending colon
+",Rectosigtmoid colon,1,"{'Medicine': 0.4469, 'Biology': 0.3311, 'Health': 0.2219}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"The commonest cause of congenital hypothyroidism is -
+Options: 
+0. Thyroid dysgenesis
+1. Pendred syndrome
+2. Defective release
+3. Deficiency of deiodinase
+",Thyroid dysgenesis,0,"{'Medicine': 0.4897, 'Biology': 0.3628, 'Health': 0.1475}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (6, 9)]","tensor([[ 9,  6,  6],
+        [13, 13,  9]])",13,[6],[9]
+"Alexithymia is:
+Options: 
+0. A feeling of intense rapture
+1. Pathological sadness
+2. Affective flattening
+3. Inability to recognise and describe feelings
+",Inability to recognise and describe feelings,3,"{'Psychology': 0.7685, 'Medicine': 0.2315}","[0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0]","[(13, 7)]","tensor([[13],
+        [ 7]])",7,[13],[]
+"Adenosine deaminase deficiency is seen in the following:
+Options: 
+0. Common variable immunodeficiency
+1. Severe combined immunodeficiency
+2. Chronic granulomatous disease
+3. Nezelof syndrome
+",Severe combined immunodeficiency,1,"{'Biology': 0.3923, 'Medicine': 0.3923, 'Health': 0.2153}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (9, 13), (6, 13)]","tensor([[13,  6,  9,  6],
+        [ 9,  9, 13, 13]])",13,[6],[9]
+"A 35-year-old premenopausal patient as recently developed a 1.5 cm sized pigmented lesion on her back. Which of the following forms of tissue diagnosis will you recommend for her?
+Options: 
+0. Needle biopsy
+1. Trucut biopsy
+2. Excision biopsy
+3. Incisional biopsy
+",Excision biopsy,2,"{'Medicine': 0.4, 'Biology': 0.2682, 'Health': 0.1987, 'Psychology': 0.1332}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (7, 13), (6, 9), (7, 9)]","tensor([[ 9,  6,  7,  6,  7],
+        [13, 13, 13,  9,  9]])",13,"[6, 7]",[9]
+"Early mediators of allergic rhinitis are -a) Leukotrieneb) IL-4c) IL-5d) Bradykinine) PAF
+Options: 
+0. ab
+1. bc
+2. acd
+3. abcde
+",abcde,3,"{'Biology': 0.3378, 'Medicine': 0.3056, 'Health': 0.2049, 'Chemistry': 0.1518}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (2, 9), (6, 13), (2, 13)]","tensor([[13,  6,  2,  6,  2],
+        [ 9,  9,  9, 13, 13]])",9,"[6, 2]",[13]
+"Which of the following is not a clinical presentation of Peripheral arterial occlusion
+Options: 
+0. Pain
+1. Pallor
+2. Anesthesia
+3. None of the above
+",None of the above,3,"{'Medicine': 0.6872, 'Biology': 0.1873, 'Health': 0.1255}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"All are cholinergic drugs except
+Options: 
+0. Memantine
+1. Tacrine
+2. Rivastigmine
+3. Donepezil
+",Memantine,0,"{'Biology': 0.3187, 'Medicine': 0.3892, 'Chemistry': 0.1749, 'Health': 0.1172}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(2, 9), (6, 9), (9, 13), (2, 13), (6, 13)]","tensor([[ 2,  6,  9,  2,  6],
+        [ 9,  9, 13, 13, 13]])",13,"[2, 6]",[9]
+"Following all are syndromes associated with renal disease except
+Options: 
+0. Lowe Syndrome
+1. Denys-Drash Syndrome
+2. Alport Syndrome
+3. Sinding-Larsen-Johansson Syndrome
+",Sinding-Larsen-Johansson Syndrome,3,"{'Medicine': 0.7202, 'Biology': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Lactating women with painful breast, 1st investigation to be done should be:
+Options: 
+0. USG
+1. Mammography
+2. CT
+3. MR1
+",USG,0,"{'Medicine': 0.8581, 'Biology': 0.1419}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"The complication least likely to occur in a pseudocyst of the pancreas is:
+Options: 
+0. Haemorrhage
+1. Torsion
+2. Infection
+3. Carcinomatous change
+",Carcinomatous change,3,"{'Medicine': 0.7202, 'Biology': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"A 25-year old man with bilateral gynecomastia and multiple metastatic tumor nodules in both lung fields would most likely have primary cancer of the?
+Options: 
+0. Bone marrow
+1. Testicle
+2. Kidney
+3. Islets cells of the pancreas.
+",Testicle,1,"{'Medicine': 0.8001, 'Biology': 0.1197}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"Denominator in specificity ?
+Options: 
+0. True positive
+1. True negative
+2. True positive plus false negative
+3. True negative plus false positive
+",True negative plus false positive,3,"{'Math': 0.7202, 'Biology': 0.1607, 'Medicine': 0.1191}","[1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 0), (13, 0)]","tensor([[ 9, 13],
+        [ 0,  0]])",0,"[9, 13]",[]
+"All of the following must be done for management of patient with the following ECG, except?
+Options: 
+0. CPR for 60-90 seconds
+1. Epinephrine
+2. Vasopressin
+3. Soda bicarbonate
+",Soda bicarbonate,3,"{'Medicine': 0.5363, 'Biology': 0.2663, 'Health': 0.1973}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Which of the changes occur in bone growth -
+Options: 
+0. Increased acid phosphatase
+1. Increased urinary calcium
+2. Increased bone nucleotidase
+3. Increased osteocalcin
+",Increased osteocalcin,3,"{'Biology': 0.7202, 'Medicine': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9)]","tensor([[13,  6],
+        [ 9,  9]])",9,"[13, 6]",[]
+"Aery supplying major pa of superolateral surface of brain is
+Options: 
+0. Middle cerebral aery
+1. Anterior cerebral aery
+2. Posterior cerebral aery
+3. Veebral aery
+",Middle cerebral aery,0,"{'Medicine': 0.7285, 'Biology': 0.1625, 'Health': 0.109}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"What are root values of nerve supplying muscle needed for latter pa of the following action?
+Options: 
+0. C7, C8
+1. C8, T1
+2. C5, C6
+3. C5, C6, C7
+","C5, C6, C7",3,"{'Medicine': 0.3025, 'Biology': 0.4084, 'Health': 0.166, 'Psychology': 0.123}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(6, 13), (7, 13), (13, 9), (6, 9), (7, 9)]","tensor([[ 6,  7, 13,  6,  7],
+        [13, 13,  9,  9,  9]])",9,"[6, 7]",[13]
+"A patient after alcoholic drink fell asleep in chair overnight with hanging arm and develops Saturday Night Palsy. Which of the following best describes the clinical manifestations?
+Options: 
+0. Neuropraxia
+1. Axonotmesis
+2. Neurotmesis
+3. Necroptosis
+",Neuropraxia,0,"{'Medicine': 0.3709, 'Biology': 0.2748, 'Health': 0.2036, 'Psychology': 0.1508}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (7, 13), (6, 9), (7, 9)]","tensor([[ 9,  6,  7,  6,  7],
+        [13, 13, 13,  9,  9]])",13,"[6, 7]",[9]
+"Polycystic ovarian disease is associated with :
+Options: 
+0. Ovarian cancer
+1. Endometrial carcinoma
+2. Congenital adrenal hyperplasia
+3. Vaginal carcinoma
+",Endometrial carcinoma,1,"{'Medicine': 0.3709, 'Biology': 0.2748, 'Health': 0.2036, 'Psychology': 0.1508}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (7, 13), (6, 9), (7, 9)]","tensor([[ 9,  6,  7,  6,  7],
+        [13, 13, 13,  9,  9]])",13,"[6, 7]",[9]
+"All are true for Grave's disease except: March 2012
+Options: 
+0. Commoner in males
+1. Eye signs are frequent
+2. Family history of autoimmune endocrine disorders may be present
+3. Presence of thyroid stimulating antibodies
+",Commoner in males,0,"{'Medicine': 0.7202, 'Biology': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"which of the following is not a side effect of MAOI
+Options: 
+0. hypeensive crisis
+1. hypotension
+2. sexual dysfunctions
+3. cheese reaction
+",hypotension,1,"{'Medicine': 0.4, 'Biology': 0.2682, 'Psychology': 0.1987, 'Health': 0.1332}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (7, 13), (6, 13), (7, 9), (6, 9)]","tensor([[ 9,  7,  6,  7,  6],
+        [13, 13, 13,  9,  9]])",13,"[7, 6]",[9]
+"In the most refractive eyes the peak sensitivity of retinal rods and cones pigment is?
+Options: 
+0. 260 and 500 respectively
+1. 460 and 480 respectively
+2. 398 and 550 respectively
+3. 498 and 555 respectively
+",498 and 555 respectively,3,"{'Biology': 0.7222, 'Physics': 0.1319, 'Medicine': 0.1458}","[0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(1, 9), (13, 9)]","tensor([[ 1, 13],
+        [ 9,  9]])",9,"[1, 13]",[]
+"Phacoemulsification incision is at ?
+Options: 
+0. Sclero-corneal junction
+1. Cornea
+2. Sclera
+3. None of the above
+",Sclero-corneal junction,0,"{'Medicine': 0.8025, 'Biology': 0.1086}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"All the following are the features of the Kuntscher (K) nail devised by a German surgeon for internal fixation of femoral fractures except
+Options: 
+0. It is clover leaf in cross section
+1. The nail has eye at one end
+2. The nail is a hollow with a slot on one side
+3. The fixation by k nailing is based on the three point fixation
+",The nail has eye at one end,1,"{'Medicine': 0.5114, 'Engineering': 0.2807, 'History': 0.2079}","[0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0]","[(4, 13), (12, 13)]","tensor([[ 4, 12],
+        [13, 13]])",13,"[4, 12]",[]
+"Monro-kellie doctrine is related to injury of -
+Options: 
+0. Head
+1. Abdomen
+2. Chest
+3. Leg
+",Head,0,"{'Medicine': 0.8025, 'Biology': 0.1086}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"In a double blind clinical drug trial -
+Options: 
+0. Each patient receives a placebo
+1. Each patient receives both (double) treatment
+2. The patients do not know which treatment they are receiving
+3. The patients do not know that they are in a drug trial
+",The patients do not know which treatment they are receiving,2,"{'Medicine': 0.3722, 'Biology': 0.2757, 'Health': 0.1848, 'Psychology': 0.1672}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (7, 13), (6, 9), (7, 9)]","tensor([[ 9,  6,  7,  6,  7],
+        [13, 13, 13,  9,  9]])",13,"[6, 7]",[9]
+"What is the recommended isolation period of Hepatitis A from the initial onset of symptoms?
+Options: 
+0. 1 week
+1. 2 weeks
+2. 3 weeks
+3. 4 weeks
+",2 weeks,1,"{'Health': 0.3177, 'Medicine': 0.3177, 'Biology': 0.2354, 'Other': 0.1292}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 1]","[(13, 6), (9, 6), (14, 6), (6, 13), (9, 13), (14, 13)]","tensor([[13,  9, 14,  6,  9, 14],
+        [ 6,  6,  6, 13, 13, 13]])",13,"[9, 14]",[6]
+"A 60-year-old male presented to the dermatology OPD with large tense bullae on large uicarial plaques with some of the bullae being hemorrhagic. On examination, the bullae did not rupture easily with absence of Nikolsky's and bulla spread sign. Some of the lesions healed with milia formation. Direct immunofluorescence test of the skin biopsy was done. Which of the following structures is most likely to be involved: -
+Options: 
+0. PA B
+1. PA D
+2. PA C
+3. PA A
+",PA B,0,"{'Medicine': 0.4891, 'Biology': 0.2429, 'Health': 0.1473, 'Other': 0.1206}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 1]","[(9, 13), (6, 13), (14, 13)]","tensor([[ 9,  6, 14],
+        [13, 13, 13]])",13,"[9, 6, 14]",[]
+"Morphine when used for cancer palliative therapy least likely to cause:
+Options: 
+0. Nausea & vomiting
+1. Constipation
+2. Dry mouth
+3. Respiratory depression
+",Dry mouth,2,"{'Medicine': 0.3709, 'Biology': 0.2748, 'Psychology': 0.2036, 'Health': 0.1508}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (7, 13), (6, 13), (7, 9), (6, 9)]","tensor([[ 9,  7,  6,  7,  6],
+        [13, 13, 13,  9,  9]])",13,"[7, 6]",[9]
+"The duration of a ventricular myocyte action potential is
+Options: 
+0. Approximately twice as long as the relative refractory period
+1. As long in duration as the QRS complex
+2. Nearly as long as the QT interval
+3. Twice as long in skeletal muscle
+",Nearly as long as the QT interval,2,"{'Biology': 0.7103, 'Medicine': 0.1936}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9)]","tensor([[13],
+        [ 9]])",9,[13],[]
+"A girl has pain and blurring of vision while reading
+Options: 
+0. Asthenopia
+1. Esotropia
+2. Exotropia
+3. Esophoria
+",Asthenopia,0,"{'Medicine': 0.7202, 'Biology': 0.1607, 'Psychology': 0.1191}","[0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (7, 13)]","tensor([[ 9,  7],
+        [13, 13]])",13,"[9, 7]",[]
+"Wave V in BERA corresponds to -
+Options: 
+0. Inferior colliculus
+1. Lateral lemniscus
+2. Cochlear nucleus
+3. Eighth-nerve
+",Lateral lemniscus,1,"{'Medicine': 0.5856, 'Biology': 0.2381, 'Psychology': 0.1764}","[0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (7, 13)]","tensor([[ 9,  7],
+        [13, 13]])",13,"[9, 7]",[]
+"Postmortem caloricity is not seen in?
+Options: 
+0. Strychnine poisoning
+1. Typhoid
+2. Organophosphorus poisoning
+3. Septicemia
+",Organophosphorus poisoning,2,"{'Medicine': 0.7506, 'Biology': 0.1371, 'Health': 0.1123}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Which of the following malignancy is associated with underlying progression and spreads characteristically in a stepwise fashion and hence staging the diseaseis an impoant prognostic factor?
+Options: 
+0. Hodgkin's lymphoma
+1. Multiple myeloma
+2. Mature T cell NHL
+3. Mature B cell NHL
+",Hodgkin's lymphoma,0,"{'Medicine': 0.4987, 'Biology': 0.2241, 'Health': 0.166, 'Economics': 0.1113}","[0, 0, 0, 0, 0, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (5, 13)]","tensor([[ 9,  6,  5],
+        [13, 13, 13]])",13,"[9, 6, 5]",[]
+"Which of the following is true of Chicken pox?
+Options: 
+0. Virus not found in scab
+1. Virus can be grown on chick embryo
+2. Caused by RNA virus
+3. Does not cross the placental barrier
+",Virus not found in scab,0,"{'Biology': 0.4295, 'Medicine': 0.2605, 'Health': 0.193, 'History': 0.117}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 1, 0]","[(13, 9), (6, 9), (12, 9), (6, 13), (12, 13)]","tensor([[13,  6, 12,  6, 12],
+        [ 9,  9,  9, 13, 13]])",9,"[6, 12]",[13]
+"Isometric relaxation is defined as
+Options: 
+0. Relaxation of both atria
+1. Relaxation of both atria with all valves open
+2. Relaxation of LV with mital and aortic valve closed
+3. Relaxation of LV with mital and aortic valve open
+",Relaxation of LV with mital and aortic valve closed,2,"{'Biology': 0.3628, 'Medicine': 0.4897, 'Health': 0.1475}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(6, 9), (9, 13), (6, 13)]","tensor([[ 6,  9,  6],
+        [ 9, 13, 13]])",13,[6],[9]
+"A 35-year-old female patient Radha having children aged 5 and 6 years has history of amenorrhea and galactorrhea. Blood examination reveals increased prolactin. CT of head is likely to reveal:
+Options: 
+0. Pituitary adenoma
+1. Craniopharyngioma
+2. Sheehan's syndrome
+3. Pinealoma
+",Pituitary adenoma,0,"{'Medicine': 0.3709, 'Biology': 0.2748, 'Health': 0.2036, 'Psychology': 0.1508}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (7, 13), (6, 9), (7, 9)]","tensor([[ 9,  6,  7,  6,  7],
+        [13, 13, 13,  9,  9]])",13,"[6, 7]",[9]
+"Full blown immunodeficiency syndrome ,is characterized by -
+Options: 
+0. High viral titres with low CD4 count
+1. Low viral titres with low CD4 count ,
+2. High viral titres with high CD4 count
+3. High CD4 and high CD8
+",High viral titres with low CD4 count,0,"{'Medicine': 0.3709, 'Biology': 0.2748, 'Health': 0.2036, 'Psychology': 0.1508}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (7, 13), (6, 9), (7, 9)]","tensor([[ 9,  6,  7,  6,  7],
+        [13, 13, 13,  9,  9]])",13,"[6, 7]",[9]
+"A 22 year old lady died. The postmoum appearance that will indicate that she has had delivered a child are all, except :
+Options: 
+0. Walls of uterus are convex from inside.
+1. Cervix is irregular and external os is patulous
+2. Body of uterus is twice the length of cervix.
+3. Uterus is bulky, large and heavy than nullipara
+",Walls of uterus are convex from inside.,0,"{'Medicine': 0.7478, 'Biology': 0.151, 'Health': 0.1012}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"For Mrs Rekha, probability of having a baby of BW < 2500 gms is 0.50 and of having a BW 2500-2999 gms is 0.20. So the probability for Mrs. Rekha to have a baby of BW < 3 kg is
+Options: 
+0. 0.3
+1. 1
+2. 0.1
+3. 0.7
+",0.7,3,"{'Math': 0.8176, 'Health': 0.1824}","[1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]","[(6, 0)]","tensor([[6],
+        [0]])",0,[6],[]
+"Which of the following is not seen in the given clinical condition:
+Options: 
+0. Glaucoma
+1. Seizures
+2. Port wine stain
+3. Parkinsonian signs
+",Parkinsonian signs,3,"{'Medicine': 0.7202, 'Biology': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Auer bodies are seen in -a)  M1-AMLb)  M3-AMLc)  M6-AMLd)  ALL
+Options: 
+0. ab
+1. bc
+2. c
+3. d
+",ab,0,"{'Biology': 0.2689, 'Medicine': 0.7311}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"The most sensitive test to detect argemone oil is:
+Options: 
+0. Paper chromatography
+1. Nitric acid test
+2. Nulgonda technique
+3. Methylene blue reduction test
+",Paper chromatography,0,"{'Medicine': 0.4755, 'Biology': 0.2884, 'Chemistry': 0.2361}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13)]","tensor([[ 9,  2],
+        [13, 13]])",13,"[9, 2]",[]
+"Which of the following is category 3 in Maastricht classification of donation after cardiac death?
+Options: 
+0. Awaiting cardiac arrest
+1. Brought in dead
+2. Unsuccessful resuscitation
+3. Cardiac arrest after brainstem death
+",Awaiting cardiac arrest,0,"{'Medicine': 0.7731, 'Biology': 0.1412}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"Giant cell tumor is seen at
+Options: 
+0. Epiphysis
+1. Metaphysis
+2. Diaphysis
+3. Growth plate
+",Epiphysis,0,"{'Medicine': 0.6331, 'Biology': 0.2107, 'Health': 0.1561}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"All secondaries cause osteolytic lesions except
+Options: 
+0. Prostate
+1. Breast
+2. Thyroid
+3. Bronchus
+",Prostate,0,"{'Medicine': 0.7765, 'Biology': 0.1284}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]
+"Regular drinking of which of the following can help prevent Urinary tract infection (UTI)?
+Options: 
+0. Grape juice
+1. Orange juice
+2. Cranberry juice
+3. Raspberry juice
+",Cranberry juice,2,"{'Biology': 0.3056, 'Medicine': 0.3378, 'Health': 0.2049, 'Chemistry': 0.1518}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(6, 9), (2, 9), (9, 13), (6, 13), (2, 13)]","tensor([[ 6,  2,  9,  6,  2],
+        [ 9,  9, 13, 13, 13]])",13,"[6, 2]",[9]
+"Dystrophic calcification is seen in ?
+Options: 
+0. Milk alkali syndrome
+1. Atheromatous plaque
+2. Hyperparathyroidism
+3. Vitamin A intoxication
+",Atheromatous plaque,1,"{'Medicine': 0.6285, 'Biology': 0.2312, 'Health': 0.1402}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Rasmussen's aneurysm occurs due to
+Options: 
+0. Veebral aery
+1. Bronchial aery
+2. pulmonary aery
+3. Posterior intercostal aery
+",pulmonary aery,2,"{'Medicine': 0.5114, 'Biology': 0.2807, 'Health': 0.2079}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"A 23 year old profession footballer suffered a twisting injury to his right ankle. On examination, there is a lot of swelling around the medial malleolus but x-ray doesn't show any fracture. The structure injured could be
+Options: 
+0. Deltoid Ligament
+1. Anterior talofibular ligament
+2. Spring ligament
+3. Tendo Achilles
+",Deltoid Ligament,0,"{'Medicine': 0.6331, 'Biology': 0.2107, 'Health': 0.1561}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Most important intracellular cation -
+Options: 
+0. Na+
+1. K+
+2. Ca2+
+3. Mg2+
+",K+,1,"{'Biology': 0.7222, 'Medicine': 0.1319, 'Chemistry': 0.1458}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (2, 9)]","tensor([[13,  2],
+        [ 9,  9]])",9,"[13, 2]",[]
+"Vasanti, a 25-year-old-girl, presents with complaints of fever and weakness. On examination there is splenomegaly of 3 cm below the costal margin.Hb is 8 gm/dL, TLC is 3,000/mm3 , platelet count is 80,000 mm3. Which of the following is the least likely diagnosis -
+Options: 
+0. Acute lymphocytic leukemia
+1. Anemia of chronic disease
+2. Aplastic anemia
+3. Megaloblastic anemia
+",Aplastic anemia,2,"{'Medicine': 0.7202, 'Biology': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[]
+"Hyperkalemia is caused by ?
+Options: 
+0. Amphotiricin B
+1. Beta agonists
+2. Gentamycin
+3. Succinylcholine
+",Succinylcholine,3,"{'Medicine': 0.3709, 'Biology': 0.2748, 'Chemistry': 0.2036, 'Health': 0.1508}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13), (6, 13), (2, 9), (6, 9)]","tensor([[ 9,  2,  6,  2,  6],
+        [13, 13, 13,  9,  9]])",13,"[2, 6]",[9]
+"TRUE about ureter's entry into the bladder:1. At medial angle of trigone2. At lateral angle of trigone3. Make an angle4. Is straight5. Valveless
+Options: 
+0. 1,3 & 5
+1. 2,3 & 5
+2. 1,2 & 4
+3. 1,3 & 5
+","2,3 & 5",1,"{'Biology': 0.1824, 'Medicine': 0.8176}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[]

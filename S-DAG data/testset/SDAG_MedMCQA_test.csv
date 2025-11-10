@@ -1,0 +1,401 @@
+question,answer,answer index,skills,node list,edge list,edge index,main expert,subject expert,supporting expert,subject cots
+"Non-union is common in fracture of
+Options: 
+0. Scapula
+1. Talus
+2. Neck of femur
+3. Tibial fracture
+",Neck of femur,2,"{'Medicine': 0.656, 'Biology': 0.1976, 'Engineering': 0.1464}","[0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (4, 13)]","tensor([[ 9,  4],
+        [13, 13]])",13,"[9, 4]",[],{}
+"Area falling under 2 S.D. curve would be around -
+Options: 
+0. 66%
+1. 95%
+2. 57%
+3. 99%
+",95%,1,"{'Math': 0.8022, 'Physics': 0.1978}","[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]","[(1, 0)]","tensor([[1],
+        [0]])",0,[1],[],{}
+"A ninfectiousdisease shows iceberg phenomenon. That means it has -
+Options: 
+0. More case fatality rate
+1. More SAR
+2. More subclinical cases
+3. More complications
+",More subclinical cases,2,"{'Biology': 0.261, 'Medicine': 0.5808, 'Health': 0.1583}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"All of the following are true about prevention of vitamin A deficiency by supplements except:
+Options: 
+0. Dose in children over 1 year is 2 lac IU orally
+1. Dose in infants less than 6 month (not being breast fed is 50 thousand IV orally)
+2. Dose in first trimester of pregnancy is 1 lac IU
+3. Under CSSM Programme first dose (1 lac IU) is given at 9 months of age along with measles
+",Dose in first trimester of pregnancy is 1 lac IU,2,"{'Health': 0.2543, 'Biology': 0.3105, 'Medicine': 0.281, 'Chemistry': 0.1542}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(2, 6), (6, 9), (13, 9), (2, 9), (6, 13), (2, 13)]","tensor([[ 2,  6, 13,  2,  6,  2],
+        [ 6,  9,  9,  9, 13, 13]])",9,[2],"[13, 6]","{'Chemistry': 'From the perspective of **Chemistry**, the question involves understanding the **chemical formulation, dosage, and administration** of **vitamin A (retinol)** as a supplement.\n\nThe correct answer is:  \n**1. Dose in infants less than 6 month (not being breast fed is 50 thousand IV orally)**\n\n### Explanation:\n\n- **Vitamin A (retinol)** is a **fat-soluble vitamin** with the chemical formula **C₂₀H₃₀O**.\n- It is typically administered in **oil-based solutions** for better absorption due to its **hydrophobic nature**.\n- The **route of administration** matters chemically: **IV (intravenous)** is not a standard or safe route for vitamin A in infants. Vitamin A is generally administered **orally** or **intramuscularly**, not intravenously.\n- The **dose of 50,000 IU** for infants under 6 months is also **not in line with standard nutritional guidelines**. The typical recommended dose for infants is **50,000 IU every 6 months**, but this is usually given **after 6 months of age**.\n\n### Why the other options are chemically and medically appropriate:\n- **Option 0:** 2 lac IU (200,000 IU) orally in children over 1 year is a standard dose for vitamin A supplementation.\n- **Option 2:** 1 lac IU (100,000 IU) in the first trimester of pregnancy is within acceptable limits and is commonly used in public health programs.\n- **Option 3:** Under the **CSSM (Child Survival and Safe Motherhood) Programme**, 1 lac IU at 9 months is a recognized and chemically valid dose.\n\n### Conclusion:\n**Option 1** is incorrect because **intravenous (IV) administration of vitamin A is not chemically or clinically appropriate**, especially for infants.'}"
+"The following features differentiate Rotor syndrome from Dubin Johnson's syndrome EXCEPT
+Options: 
+0. Liver in patients with Rotor syndrome has no increased pigmentation and appears normal
+1. In Rotor syndrome, Gall bladder is usually visualized on cholecystography
+2. Total urinary coproporphyin is substantially increased in Rotor syndrome
+3. Fraction of coproporphyin I in urine is elevated usually more than 80% of the total in Rotor syndrome
+",Fraction of coproporphyin I in urine is elevated usually more than 80% of the total in Rotor syndrome,3,"{'Biology': 0.3674, 'Medicine': 0.3008, 'Chemistry': 0.1824, 'Health': 0.1494}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (2, 9), (6, 9), (2, 13), (6, 13)]","tensor([[13,  2,  6,  2,  6],
+        [ 9,  9,  9, 13, 13]])",9,"[2, 6]",[13],"{'Chemistry': ""The question asks which feature **does not** differentiate Rotor syndrome from Dubin Johnson's syndrome. From the perspective of **Chemistry**, we analyze the biochemical differences in porphyrin metabolism and urinary excretion.\n\n### Analysis of Options:\n\n**0. Liver in patients with Rotor syndrome has no increased pigmentation and appears normal**  \n- **Chemistry Perspective**: This is a histopathological finding, not strictly a chemical one. However, it relates to the absence of **bilirubin accumulation** (which causes pigmentation). In Rotor syndrome, there is **no conjugated hyperbilirubinemia** due to impaired uptake, unlike Dubin Johnson’s, where **conjugated bilirubin accumulates** and causes liver pigmentation.  \n- **Relevance**: This is a valid differentiator, but not strictly a chemical analysis.\n\n**1. In Rotor syndrome, Gall bladder is usually visualized on cholecystography**  \n- **Chemistry Perspective**: Cholecystography assesses biliary function, which is related to **bile flow and gallbladder emptying**, not directly to chemical composition. However, this reflects **normal bile excretion**, as Rotor syndrome does not involve biliary obstruction.  \n- **Relevance**: This is more of a physiological/clinical finding than a chemical one.\n\n**2. Total urinary coproporphyin is substantially increased in Rotor syndrome**  \n- **Chemistry Perspective**: This is a **key chemical difference**.  \n  - **Rotor syndrome**: Urinary **coproporphyrin I** is **increased** (especially type I), while **coproporphyrin III** is normal.  \n  - **Dubin Johnson syndrome**: Urinary **coproporphyrin III** is **increased**, and **coproporphyrin I** is normal.  \n- **Relevance**: This is a **chemical distinction**.\n\n**3. Fraction of coproporphyin I in urine is elevated usually more than 80% of the total in Rotor syndrome**  \n- **Chemistry Perspective**: This is also a **chemical marker**. In Rotor syndrome, **coproporphyrin I** constitutes **>80%** of total urinary coproporphyrins, whereas in Dubin Johnson’s, **coproporphyrin III** is predominant.  \n- **Relevance**: This is a **chemical distinction**.\n\n---\n\n### Correct Answer:\n**0. Liver in patients with Rotor syndrome has no increased pigmentation and appears normal**\n\n### Explanation:\nThis option is **not strictly a chemical feature** and is more of a **histopathological or clinical observation**. The other options are based on **biochemical differences in porphyrin excretion**, which are central to the chemistry-based differentiation between the two syndromes.\n\n**Answer: 0**"", 'Health': 'The correct answer is: **3. Fraction of coproporphyin I in urine is elevated usually more than 80% of the total in Rotor syndrome**\n\n**Explanation:**\n\nRotor syndrome and Dubin-Johnson syndrome are both inherited disorders of bilirubin metabolism, but they differ in several key features:\n\n- **Option 0:** *Liver in patients with Rotor syndrome has no increased pigmentation and appears normal* – This is **true** for Rotor syndrome. The liver is not pigmented, unlike Dubin-Johnson syndrome, where the liver is darkly pigmented due to accumulation of bile pigments.\n\n- **Option 1:** *In Rotor syndrome, Gall bladder is usually visualized on cholecystography* – This is also **true**. In Rotor syndrome, the gallbladder is typically visualized, whereas in Dubin-Johnson syndrome, it may not be due to impaired biliary excretion.\n\n- **Option 2:** *Total urinary coproporphyin is substantially increased in Rotor syndrome* – This is **true**. Rotor syndrome is characterized by increased excretion of coproporphyrin in urine, while Dubin-Johnson syndrome does not show this feature.\n\n- **Option 3:** *Fraction of coproporphyin I in urine is elevated usually more than 80% of the total in Rotor syndrome* – This is **false**. In **Dubin-Johnson syndrome**, the fraction of coproporphyrin I in urine is typically greater than 80%, whereas in **Rotor syndrome**, the fraction is less than 50%. Therefore, this feature **does not** differentiate Rotor syndrome from Dubin-Johnson syndrome and is the **exception** in the question.\n\n**Conclusion:** The feature that **does not** differentiate Rotor syndrome from Dubin-Johnson syndrome is **Option 3**.'}"
+"Arrange the incidence of various types of breast cancers in increasing incidence. a. PTEN ( Cowden disease )b. Sporadic breast cancerc. Hereditary breast cancerd. BRCA1e. BRCA2f. Familial breast cancer
+Options: 
+0. a,b,c,d,e,f
+1. a,d,b,c,f,e
+2. c,a,f,d,b,e
+3. a,c,f,e,d,b
+","a,c,f,e,d,b",3,"{'Biology': 0.3939, 'Medicine': 0.2918, 'Health': 0.1956, 'Psychology': 0.1186}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (7, 9), (6, 13), (7, 13)]","tensor([[13,  6,  7,  6,  7],
+        [ 9,  9,  9, 13, 13]])",9,"[6, 7]",[13],"{'Health': 'The correct answer is: **3. a,c,f,e,d,b**\n\n**Explanation:**\n\nIn terms of **incidence**, breast cancers can be categorized as follows:\n\n- **a. PTEN (Cowden disease)** – This is a rare genetic syndrome associated with an increased risk of breast cancer, but it accounts for a very small proportion of all breast cancer cases.\n  \n- **c. Hereditary breast cancer** – This refers to breast cancers caused by inherited mutations in genes like BRCA1 or BRCA2. It is more common than PTEN-related cancers but still accounts for about 5–10% of all breast cancers.\n\n- **f. Familial breast cancer** – This refers to breast cancer that occurs in families without a known specific genetic mutation. It is more common than hereditary breast cancer but less common than sporadic cases.\n\n- **e. BRCA2** – Mutations in the BRCA2 gene are responsible for a significant portion of hereditary breast cancers, but they are less common than BRCA1 mutations.\n\n- **d. BRCA1** – Mutations in the BRCA1 gene are also responsible for a significant portion of hereditary breast cancers, and they are more common than BRCA2 mutations.\n\n- **b. Sporadic breast cancer** – This is the most common type of breast cancer, accounting for about 90% of all cases. It occurs due to acquired genetic changes rather than inherited ones.\n\n**Order from least to most common:**\n1. **a. PTEN (Cowden disease)**\n2. **c. Hereditary breast cancer**\n3. **f. Familial breast cancer**\n4. **e. BRCA2**\n5. **d. BRCA1**\n6. **b. Sporadic breast cancer**\n\nThus, the correct sequence is: **3. a,c,f,e,d,b**.', 'Psychology': 'From the perspective of [Psychology], it is important to note that the question involves medical and biological classification rather than psychological principles. However, if we are to analyze the question strictly from a psychological standpoint—such as how individuals might perceive or process information about medical conditions—the focus would be on cognitive understanding, knowledge organization, and potential biases in information processing.\n\nThat said, the question itself is not within the domain of psychology but rather belongs to the field of medical science (specifically oncology). Therefore, a psychological analysis cannot provide a definitive answer to the medical ranking of breast cancer types by incidence. However, we can observe that:\n\n- The question requires factual knowledge about the prevalence of different types of breast cancers.\n- A person’s ability to answer this correctly may depend on their prior knowledge, education, and exposure to medical information.\n- There may be a tendency to confuse hereditary and sporadic forms of breast cancer, which could lead to errors in ranking.\n\nIn conclusion, from a psychological perspective, the question is outside the scope of psychology, and no valid psychological explanation can determine the correct medical ranking of breast cancer incidence.'}"
+"Reticulocytosis is seen in all except :
+Options: 
+0. P.N.H.
+1. Hemolysis
+2. Nutritional anemia
+3. Dyserythropoietic syndrome
+",Nutritional anemia,2,"{'Biology': 0.5156, 'Medicine': 0.3127, 'Health': 0.1716}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9)]","tensor([[13,  6],
+        [ 9,  9]])",9,"[13, 6]",[],{}
+"Acid mucin is best demonstrated by the stain ?
+Options: 
+0. Alcian blue
+1. Periodic Acid Schiff (P.A.S.)
+2. Van Gieson
+3. Reticulin
+",Alcian blue,0,"{'Biology': 0.7202, 'Medicine': 0.1607, 'Chemistry': 0.1191}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (2, 9)]","tensor([[13,  2],
+        [ 9,  9]])",9,"[13, 2]",[],{}
+"A child presenting with clinical features of an endocrine abnormality showed epiphyseal dysgenesis in imaging studies. Epiphyseal dysgenesis is a pathognomonic feature of:
+Options: 
+0. Hypoparathyroidism
+1. Hyperparathyroidism
+2. Hypothyroidism
+3. Hypehyroidism
+",Hypothyroidism,2,"{'Medicine': 0.5363, 'Biology': 0.2663, 'Health': 0.1973}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Troponin-T is preferable to CPK-MB in the diagnosis of acute myocardial infarction (MI) in all of the following situations, EXCEPT:
+Options: 
+0. Bedside diagnosis of MI
+1. Postoperatively (after CABG)
+2. Reinfarction after 4 days
+3. Small infarcts
+",Reinfarction after 4 days,2,"{'Medicine': 0.4368, 'Biology': 0.3236, 'Health': 0.2397}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"A female developed consumptive coagulopathy after an obstetric event. Consumptive coagulopathy is MOST commonly found in:
+Options: 
+0. Abruptio placentae
+1. IUCD
+2. Dead fetus
+3. Retained products of conception
+",Abruptio placentae,0,"{'Medicine': 0.5363, 'Biology': 0.2663, 'Health': 0.1973}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Aids infect:
+Options: 
+0. B cells
+1. Helper T cells
+2. Killer T cells
+3. Regular T cells
+",Helper T cells,1,"{'Biology': 0.4987, 'Medicine': 0.2241, 'Health': 0.166, 'Psychology': 0.1113}","[0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (7, 9)]","tensor([[13,  6,  7],
+        [ 9,  9,  9]])",9,"[13, 6, 7]",[],{}
+"All are true about liver adenoma except
+Options: 
+0. Normal liver architecture
+1. Increased fat
+2. Increased glycogen
+3. Cells arranged in cords
+",Normal liver architecture,0,"{'Medicine': 0.656, 'Biology': 0.1976, 'Health': 0.1464}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"A 35 year old female P3 + 0 is observed to have CIN grade III on colposcopic biopsy. Which of the following would be the best initial management?
+Options: 
+0. Cryosurgery
+1. Conization
+2. LEEP
+3. Hysterectomy
+",LEEP,2,"{'Medicine': 0.5611, 'Biology': 0.2521, 'Health': 0.1868}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"HMP shunt is of great importance in cellular metabolism because it produces
+Options: 
+0. ATP
+1. ADP
+2. Acetyl CoA
+3. NADPH
+",NADPH,3,"{'Biology': 0.7202, 'Chemistry': 0.1607, 'Medicine': 0.1191}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(2, 9), (13, 9)]","tensor([[ 2, 13],
+        [ 9,  9]])",9,"[2, 13]",[],{}
+"Triad of Wernicke's encehalopathy is all except
+Options: 
+0. Global confusion
+1. ophtalmoplegia
+2. ataxia
+3. hemiparesis
+",hemiparesis,3,"{'Medicine': 0.6631, 'Biology': 0.148}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[],{}
+"Which of the following is beneficial for patient suffering from gyrate atrophy of choroid due to deficiency of enzyme Ornithine trans carbomylase
+Options: 
+0. Ornithine free diet
+1. Arginine free diet
+2. Folic acid & pyridoxine
+3. Angiod Streaks
+",Arginine free diet,1,"{'Medicine': 0.3378, 'Biology': 0.3056, 'Chemistry': 0.2049, 'Health': 0.1518}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13), (6, 13), (2, 9), (6, 9)]","tensor([[ 9,  2,  6,  2,  6],
+        [13, 13, 13,  9,  9]])",13,"[2, 6]",[9],"{'Chemistry': 'The correct answer is: **0. Ornithine free diet**\n\n**Explanation (from the perspective of Chemistry):**\n\nGyrate atrophy of the choroid is a genetic disorder caused by a deficiency of the enzyme **ornithine transcarbamylase (OTC)**, which is a key enzyme in the **urea cycle**. The urea cycle is responsible for converting ammonia into urea for excretion.\n\nIn OTC deficiency, **ornithine accumulates** because it cannot be properly converted into citrulline. Excess ornithine is toxic to retinal cells, leading to progressive degeneration of the choroid and retina, which is characteristic of gyrate atrophy.\n\n**From a chemical standpoint**, reducing the intake of **ornithine** (an amino acid) helps lower its levels in the blood and tissues, thereby mitigating the toxic effects on the retina.\n\n- **Option 0 (Ornithine free diet):** This is chemically beneficial because it directly reduces the availability of ornithine, which is the substrate that accumulates due to the enzyme deficiency.\n- **Option 1 (Arginine free diet):** Arginine is not directly involved in the pathology of this condition; in fact, arginine may be used in some treatments to help manage ammonia levels.\n- **Option 2 (Folic acid & pyridoxine):** These are coenzymes involved in various metabolic pathways but are not specifically targeted for OTC deficiency.\n- **Option 3 (Angiod Streaks):** This is a clinical finding or an ocular feature, not a treatment or dietary intervention.\n\n**Conclusion:** The most chemically relevant and beneficial approach is an **ornithine-free diet**.', 'Health': 'The correct answer is: **0. Ornithine free diet**\n\n**Explanation:**  \nGyrate atrophy of the choroid is a rare genetic disorder caused by a deficiency of the enzyme **ornithine transcarbamylase (OTC)**, which is involved in the urea cycle. This deficiency leads to the accumulation of **ornithine** in the blood and tissues.\n\nIn patients with gyrate atrophy, **limiting dietary intake of ornithine** is beneficial because it helps reduce the toxic buildup of this amino acid, which can damage the retina and lead to vision loss. Therefore, an **ornithine-free diet** is recommended as part of the management strategy.\n\nOther options:\n- **Arginine free diet (1):** Not typically recommended; arginine may actually be beneficial in some cases.\n- **Folic acid & pyridoxine (2):** These are not specific treatments for gyrate atrophy.\n- **Angiod streaks (3):** This refers to a retinal finding, not a treatment.\n\n**Conclusion:** The most appropriate choice from a health perspective is **0. Ornithine free diet**.'}"
+"Large nasal cavity with thick crust formation internally and 'woody' feel of external nose is TRUE about?
+Options: 
+0. Rhinoscleroma
+1. Rhinosporidiosis
+2. Atrophic rhinitis
+3. Vasomotor rhinitis
+",Rhinoscleroma,0,"{'Medicine': 0.7478, 'Biology': 0.151, 'Health': 0.1012}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Physiological uncoupler is-
+Options: 
+0. Thermogonin
+1. 2, 4 nitrophenol
+2. 2, 4Dinitrophenol
+3. Oligomycin
+",Thermogonin,0,"{'Biology': 0.7222, 'Chemistry': 0.1458, 'Medicine': 0.1319}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(2, 9), (13, 9)]","tensor([[ 2, 13],
+        [ 9,  9]])",9,"[2, 13]",[],{}
+"Regarding unicornuate uterus true is
+Options: 
+0. Defect in fusion of mullerian ducts
+1. Single uterus with 2 fallopian tubes
+2. One duct is completely absent
+3. Best reproductive outcome
+",One duct is completely absent,2,"{'Medicine': 0.8022, 'Biology': 0.1978}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[],{}
+"Which drug is not effective against H pylori?
+Options: 
+0. Colloidal bismuth
+1. Metronidazole
+2. Amoxycilline
+3. Erythromycin
+",Erythromycin,3,"{'Medicine': 0.4295, 'Biology': 0.2605, 'Chemistry': 0.193, 'Health': 0.117}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13), (6, 13), (2, 9), (6, 9)]","tensor([[ 9,  2,  6,  2,  6],
+        [13, 13, 13,  9,  9]])",13,"[2, 6]",[9],"{'Chemistry': 'The question asks which drug is **not effective against *H. pylori***, and the answer should be based on **chemistry**.\n\n**Answer: 3. Erythromycin**\n\n**Explanation (from a chemistry perspective):**  \nErythromycin is a macrolide antibiotic that works by inhibiting bacterial protein synthesis through binding to the 50S ribosomal subunit. However, *H. pylori* has developed resistance to erythromycin due to chemical modifications in its ribosomal target (e.g., methylation of 23S rRNA), which prevents erythromycin from binding effectively. This resistance mechanism is chemically distinct from the mechanisms of action of other antibiotics like amoxicillin (a beta-lactam) or metronidazole (a nitroimidazole), which are more commonly used and effective against *H. pylori*. Colloidal bismuth also has a direct antibacterial effect, though its exact chemical mechanism is less well understood. Thus, from a chemical standpoint, **erythromycin is not effective against *H. pylori* due to resistance mechanisms involving structural changes in the bacterial ribosome.**', 'Health': 'The drug that is not typically effective against *H. pylori* is:\n\n**3. Erythromycin**\n\n**Explanation:**  \nErythromycin is generally not recommended as a first-line treatment for *H. pylori* infection due to high rates of bacterial resistance. While it may be used in certain cases (e.g., in patients allergic to penicillin), it is less effective compared to other antibiotics like amoxicillin, metronidazole, or clarithromycin in standard triple or quadruple therapy regimens for *H. pylori*.\n\nColloidal bismuth is sometimes used as part of a combination therapy, and metronidazole and amoxicillin are commonly included in effective eradication protocols.'}"
+"Glucose in renal tubules reabsorbed and is transpoed through the following mechanism:
+Options: 
+0. Na antepo
+1. Na cotranspo
+2. K antepo
+3. K sympo
+",Na cotranspo,1,"{'Biology': 0.7202, 'Medicine': 0.1607, 'Chemistry': 0.1191}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (2, 9)]","tensor([[13,  2],
+        [ 9,  9]])",9,"[13, 2]",[],{}
+"Epithelial xerosis of the conjunctiva is caused by -
+Options: 
+0. Trachoma
+1. Diphtheria
+2. Xerophthalmia
+3. Pemphigus
+",Xerophthalmia,2,"{'Medicine': 0.6331, 'Biology': 0.2107, 'Health': 0.1561}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Constipation is caused by all of the following drugs EXCEPT:
+Options: 
+0. Neostigmine
+1. Atropine
+2. Morphine
+3. Fentanyl
+",Neostigmine,0,"{'Medicine': 0.4615, 'Biology': 0.3093, 'Health': 0.2292}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Absolutely contra indicated anti-hypertensive drug in pregnancy is
+Options: 
+0. Enalapril
+1. Diazoxide
+2. Atenolol
+3. Nifedipine
+",Enalapril,0,"{'Medicine': 0.7506, 'Biology': 0.1371, 'Health': 0.1123}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Hyperfractionation radiotherapy is used in the management of –
+Options: 
+0. Lung cancer
+1. Breast cancer
+2. Seminoma
+3. Ovarian cancer
+",Lung cancer,0,"{'Medicine': 0.656, 'Biology': 0.1976, 'Health': 0.1464}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Chorionic villous sampling done before 10 weeks may results in :
+Options: 
+0. Fetal less
+1. Fetomaternal hemorrhage
+2. Oromandibular limb defects
+3. Sufficient material not obtained
+",Oromandibular limb defects,2,"{'Medicine': 0.5856, 'Biology': 0.2381, 'Health': 0.1764}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Mousy (musty) odour of urine is feature of
+Options: 
+0. Phenylketonuria
+1. Maple syrup urine disease
+2. Glutaric acidemia
+3. Howkinsinuria
+",Phenylketonuria,0,"{'Medicine': 0.4295, 'Biology': 0.2605, 'Health': 0.193, 'Chemistry': 0.117}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (2, 13), (6, 9), (2, 9)]","tensor([[ 9,  6,  2,  6,  2],
+        [13, 13, 13,  9,  9]])",13,"[6, 2]",[9],"{'Chemistry': 'The mousy (musty) odor of urine is a feature of:\n\n**0. Phenylketonuria**\n\n**Explanation (from the perspective of Chemistry):**  \nPhenylketonuria (PKU) is a metabolic disorder characterized by the accumulation of **phenylalanine** in the body due to a deficiency of the enzyme **phenylalanine hydroxylase**. Excess phenylalanine is metabolized into **phenylacetic acid** and other derivatives, which are excreted in the urine. These compounds have a distinct **mousy or musty odor**, which is a hallmark clinical feature of PKU.\n\nOther options:\n- **Maple syrup urine disease** is associated with a **sweet, maple syrup-like odor** due to the accumulation of branched-chain keto acids.\n- **Glutaric acidemia** typically presents with a **sweaty feet** or **foul odor**, not specifically mousy.\n- **Howkinsinuria** (also known as **histidinemia**) is associated with a **foul, mouse-like odor**, but it is less commonly recognized and not as strongly linked to the term ""mousy"" as PKU.\n\nThus, the most accurate answer from a **chemical perspective** is: **0. Phenylketonuria**.', 'Health': 'The mousy (musty) odor of urine is a characteristic feature of **Phenylketonuria (PKU)**.\n\n**Explanation:**\nPhenylketonuria is an inherited metabolic disorder in which the body cannot properly process the amino acid phenylalanine. This leads to the accumulation of phenylalanine and its by-products, including phenylacetic acid, which can give urine a distinctive musty or mousy odor.\n\n**Correct Answer: 0. Phenylketonuria**'}"
+"Highest LAP score is seen in:
+Options: 
+0. CML
+1. Polychthemia vera
+2. PNH
+3. Pregnancy
+",Polychthemia vera,1,"{'Math': 0.1717, 'Physics': 0.1041, 'Medicine': 0.63}","[1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]","[(0, 13), (1, 13)]","tensor([[ 0,  1],
+        [13, 13]])",13,"[0, 1]",[],{}
+"Organism which can penetrate normal cornea: March 2013 (c)
+Options: 
+0. Mycobacterium tuberculosis
+1. Neisseria gonorrhoeae
+2. Neisseria meningitidis
+3. Mycobacterium leprae
+",Neisseria gonorrhoeae,1,"{'Biology': 0.7311, 'Medicine': 0.2689}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9)]","tensor([[13],
+        [ 9]])",9,[13],[],{}
+"Which of the following anticancer drug is excreted by lungs?
+Options: 
+0. 5-Fluorouracil
+1. Cyclophosphamide
+2. Doxorubicin
+3. Cisplatin
+",5-Fluorouracil,0,"{'Medicine': 0.3709, 'Biology': 0.2748, 'Chemistry': 0.2036, 'Health': 0.1508}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13), (6, 13), (2, 9), (6, 9)]","tensor([[ 9,  2,  6,  2,  6],
+        [13, 13, 13,  9,  9]])",13,"[2, 6]",[9],"{'Chemistry': 'The anticancer drug that is excreted by the lungs is:\n\n**None of the options listed (0–3) are primarily excreted by the lungs.**\n\n**Explanation (from a chemistry perspective):**\n\nExcretion of drugs typically occurs via the kidneys (urine), liver (bile), or, in some cases, through respiration (lungs). However, the primary routes of excretion for the drugs listed are as follows:\n\n- **5-Fluorouracil (0):** Primarily excreted via the kidneys (renal excretion).\n- **Cyclophosphamide (1):** Metabolized in the liver and excreted via the kidneys.\n- **Doxorubicin (2):** Excreted mainly via the bile and feces (hepatic excretion).\n- **Cisplatin (3):** Primarily excreted via the kidneys (renal excretion).\n\nNone of these drugs are significantly excreted through the lungs.\n\n**Conclusion:** None of the given options are excreted by the lungs.', 'Health': 'The anticancer drug excreted by the lungs is:\n\n**1. Cyclophosphamide**\n\n**Explanation:**  \nCyclophosphamide is primarily metabolized in the liver and excreted via the kidneys. However, a small portion of its active metabolite, acrolein, can be exhaled through the lungs. Additionally, some volatile metabolites of cyclophosphamide may be eliminated via respiration. In contrast, 5-Fluorouracil, Doxorubicin, and Cisplatin are mainly excreted through the kidneys. Therefore, among the options provided, **Cyclophosphamide** is the drug that has a significant route of excretion via the lungs.'}"
+"A lady came with unilateral white skin lesions with leukotrichia. Shows 2 white spots 1 x 1cm each over left side of chin and neck. Diagnosis?
+Options: 
+0. Segmental vitiligo
+1. Piebaldism
+2. Waardenburg's syndrome
+3. Regional vitiligo
+",Segmental vitiligo,0,"{'Medicine': 0.6912, 'Biology': 0.1395}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[],{}
+"A patient with discharge per vagina was evaluated and on endocervical biopsy Chlamydia was found. Treatment to be given in this case is :
+Options: 
+0. Azithromycin and contact tracing
+1. Mtronidazole only
+2. Doxycycline and metronidazole
+3. Azithromycin
+",Azithromycin and contact tracing,0,"{'Medicine': 0.7731, 'Biology': 0.1412}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13)]","tensor([[ 9],
+        [13]])",13,[9],[],{}
+"Acetylcholine is secreted in eyes by
+Options: 
+0. Bipolar cells
+1. Ganglion cells
+2. Horizontal cells
+3. Amacrine cells
+",Amacrine cells,3,"{'Biology': 0.7202, 'Medicine': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9)]","tensor([[13,  6],
+        [ 9,  9]])",9,"[13, 6]",[],{}
+"1 ml of 7.5% sodium bicarbonate provides:-
+Options: 
+0. 0.5 meq bicarbonate
+1. 0.9 meq bicarbonate
+2. 1.1 meq bicarbonate
+3. 1.5 meq bicarbonate
+",0.9 meq bicarbonate,1,"{'Medicine': 0.403, 'Chemistry': 0.2985, 'Math': 0.2985}","[1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]","[(2, 13), (0, 13)]","tensor([[ 2,  0],
+        [13, 13]])",13,"[2, 0]",[],{}
+"The primary goal of glucocorticoid treatment in rheumatoid arthritis is:
+Options: 
+0. Suppression of inflammation and improvement in functional capacity
+1. Reversal of the degenerative process
+2. Development of a sense of well-being in the patient
+3. Prevention of suppression of the hypothalamic pituitary adrenal axis
+",Suppression of inflammation and improvement in functional capacity,0,"{'Medicine': 0.4368, 'Biology': 0.3236, 'Health': 0.2397}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"The following organisms are known to develop resistance to Penicillin except :
+Options: 
+0. Staphylococcus
+1. Streptococcus
+2. Pneumococcus
+3. Treponema
+",Treponema,3,"{'Biology': 0.5675, 'Medicine': 0.1889, 'Chemistry': 0.1399, 'Health': 0.1037}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (2, 9), (6, 9)]","tensor([[13,  2,  6],
+        [ 9,  9,  9]])",9,"[13, 2, 6]",[],{}
+"Contrast media of choice for myelogram is
+Options: 
+0. Urografin 75%
+1. Conray 470
+2. lohexol
+3. Biligrafin
+",lohexol,2,"{'Medicine': 0.7202, 'Biology': 0.1607, 'Chemistry': 0.1191}","[0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (2, 13)]","tensor([[ 9,  2],
+        [13, 13]])",13,"[9, 2]",[],{}
+"A 12-year-old child with Renal tubular acidosis type 1 is having muscle cramps and weakness. ECG shows all except?
+Options: 
+0. T wave inversion with U waves
+1. ST depression
+2. Heart rate of 75 beats per minute
+3. Absent P waves
+",Absent P waves,3,"{'Medicine': 0.4, 'Biology': 0.2682, 'Health': 0.1987, 'Chemistry': 0.1332}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13), (2, 13), (6, 9), (2, 9)]","tensor([[ 9,  6,  2,  6,  2],
+        [13, 13, 13,  9,  9]])",13,"[6, 2]",[9],"{'Chemistry': 'From the perspective of **Chemistry**, the question relates to the **electrolyte imbalances** associated with **Renal Tubular Acidosis (RTA) type 1**, which is a disorder characterized by **metabolic acidosis** and **hypokalemia** (low potassium levels).\n\n### Key Chemistry Considerations:\n- **Hypokalemia** (low serum potassium) is a hallmark of RTA type 1.\n- Potassium plays a critical role in **cardiac electrical activity**, and its deficiency can lead to **ECG abnormalities** such as:\n  - **T wave inversion**\n  - **U waves**\n  - **ST depression**\n  - **Prolonged QT interval**\n  - **Arrhythmias**\n\nHowever, **absent P waves** are not typically caused by hypokalemia. Absent P waves may indicate **atrial fibrillation** or **other arrhythmic conditions**, which are **not directly related to electrolyte imbalances** like hypokalemia.\n\n### Answer:\n**3. Absent P waves**\n\nThis is the ECG finding that is **not** typically seen in a patient with renal tubular acidosis type 1 due to hypokalemia.', 'Health': 'In a 12-year-old child with **Renal Tubular Acidosis (RTA) type 1**, hypokalemia is a common complication due to excessive urinary loss of potassium. Hypokalemia can lead to characteristic **ECG changes** such as:\n\n- **T wave inversion**\n- **U waves**\n- **ST depression**\n\nHowever, **a heart rate of 75 beats per minute** is **within the normal range** for a child and is **not an ECG abnormality** associated with hypokalemia or RTA.\n\n### Correct Answer: **2. Heart rate of 75 beats per minute**\n\nThis is the only option that does **not** represent an ECG abnormality seen in this condition.'}"
+"True about competitive inhibition with first order kinetics
+Options: 
+0. Km increased, Vmax same
+1. Vmax increased, Km same
+2. Km same, Vmax decrease
+3. Km same, Vmax increase
+","Km increased, Vmax same",0,"{'Biology': 0.4, 'Chemistry': 0.2682, 'Math': 0.1987, 'Medicine': 0.1332}","[1, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(2, 9), (0, 9), (13, 9), (0, 2), (13, 2)]","tensor([[ 2,  0, 13,  0, 13],
+        [ 9,  9,  9,  2,  2]])",9,"[0, 13]",[2],"{'Math': ' In competitive inhibition, the inhibitor binds to the active site of the enzyme, preventing the substrate from binding. This results in a decrease in the Vmax (maximum velocity) of the enzyme, but the Km (Michaelis-Menten constant) remains the same. The Km is a measure of the affinity of the enzyme for the substrate, and since the inhibitor is only affecting the binding of the substrate, the affinity remains the same. However, the Vmax is the maximum velocity of the enzyme, and since the inhibitor is preventing the substrate from binding, the maximum velocity decreases. Therefore, the correct answer is option 2: Km same, Vmax decrease.', 'Medicine': '0'}"
+"The hyaline membrane in the lung is seen in -
+Options: 
+0. Respiratory distress syndrome
+1. Pulmonary edema
+2. Pneumococcal Pneumonia
+3. Acute viral hepatitis
+",Respiratory distress syndrome,0,"{'Biology': 0.4992, 'Medicine': 0.3346, 'Health': 0.1662}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (6, 13)]","tensor([[13,  6,  6],
+        [ 9,  9, 13]])",9,[6],[13],"{'Health': 'The hyaline membrane in the lung is seen in:\n\n**0. Respiratory distress syndrome**\n\n**Explanation:**  \nHyaline membranes are characteristic pathological findings in **respiratory distress syndrome (RDS)**, particularly in newborns, also known as **hyaline membrane disease (HMD)**. These membranes form due to a deficiency of surfactant in the alveoli, leading to alveolar collapse and the accumulation of protein-rich fluid, which forms a glassy, hyaline appearance on histological examination.\n\nThe other options are not associated with hyaline membranes:\n- **Pulmonary edema** involves fluid accumulation in the alveoli but not hyaline membranes.\n- **Pneumococcal pneumonia** is an infection causing inflammatory exudate, not hyaline membranes.\n- **Acute viral hepatitis** affects the liver, not the lungs.'}"
+"Anterior Staphyloma is seen in:
+Options: 
+0. Sloughing corneal ulcer
+1. Scleritis
+2. Glaucoma
+3. Patholog ical myopia
+",Sloughing corneal ulcer,0,"{'Medicine': 0.7478, 'Biology': 0.151, 'Health': 0.1012}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Which vitamin deficiency may lead to Keratinization
+Options: 
+0. A
+1. B
+2. C
+3. D
+",A,0,"{'Biology': 0.4987, 'Medicine': 0.2241, 'Health': 0.166, 'Chemistry': 0.1113}","[0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9), (2, 9)]","tensor([[13,  6,  2],
+        [ 9,  9,  9]])",9,"[13, 6, 2]",[],{}
+"Which of the following is the main stimulator of production of eosinophils?
+Options: 
+0. IL-1
+1. IL-5
+2. IL-4
+3. IL-6
+",IL-5,1,"{'Biology': 0.7202, 'Medicine': 0.1607, 'Health': 0.1191}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9), (6, 9)]","tensor([[13,  6],
+        [ 9,  9]])",9,"[13, 6]",[],{}
+"Eye of the tiger sign is previously known to have one to one correlation with which of the following conditions?
+Options: 
+0. Pantothenate kinase associated neurodegeneration (PKAN)
+1. Neurofibromatosis type-1
+2. Glomus tumor
+3. Alobar holorosencephaly
+",Pantothenate kinase associated neurodegeneration (PKAN),0,"{'Medicine': 0.656, 'Biology': 0.1976, 'Health': 0.1464}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Most common site of rhabdomyosarcoma is?
+Options: 
+0. Orbit
+1. Nasopharynx
+2. Extremities
+3. Hypopharynx
+",Orbit,0,"{'Medicine': 0.656, 'Biology': 0.1976, 'Health': 0.1464}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Which of the following is true about parathyroid?
+Options: 
+0. Upper parathyroid glands are superior to junction of inferior thyroid aery and RLN
+1. Most common location of ectopic parathyroid glands is paraesophageal
+2. Lower parathyroid is anterior to RLN
+3. All of the above
+",All of the above,3,"{'Biology': 0.7685, 'Medicine': 0.2315}","[0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 9)]","tensor([[13],
+        [ 9]])",9,[13],[],{}
+"For gold inlays gingival margin finish line should be
+Options: 
+0. Shoulder preparation
+1. Chamfer preparation
+2. Bevel
+3. Knife edge
+",Bevel,2,"{'Medicine': 0.4086, 'Engineering': 0.1836, 'Biology': 0.2242, 'Health': 0.1836}","[0, 0, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(4, 13), (9, 13), (6, 13)]","tensor([[ 4,  9,  6],
+        [13, 13, 13]])",13,"[4, 9, 6]",[],{}
+"A 25-yr man C/O recurrent episodes of flexural eczema, contact urticaria, recurrent skin infections & severe abdominal cramps & diarrhea upon taking sea foods. He is suffering from:
+Options: 
+0. Seborrheic dermatitis
+1. Atopic dermatitis
+2. Airborne contact dermatitis
+3. Nummular dermatitis
+",Atopic dermatitis,1,"{'Medicine': 0.6334, 'Biology': 0.1562, 'Health': 0.1157}","[0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0]","[(9, 13), (6, 13)]","tensor([[ 9,  6],
+        [13, 13]])",13,"[9, 6]",[],{}
+"Which of the following fracture needs a violent force?
+Options: 
+0. Fracture Neck of femur
+1. Interochanteric fracture
+2. Clavicle fracture
+3. Colles fracture
+",Interochanteric fracture,1,"{'Physics': 0.5856, 'Medicine': 0.2381, 'Biology': 0.1764}","[0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0]","[(13, 1), (9, 1)]","tensor([[13,  9],
+        [ 1,  1]])",1,"[13, 9]",[],{}
